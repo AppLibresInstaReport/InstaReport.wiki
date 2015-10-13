@@ -8,3 +8,11 @@ Bienvenidos a la wiki de InstaReport!
 
 Sitio Web: http://applibresinstareport.github.io/InstaReport/
 
+## Nombres y Links de github de los Integrantes:
+- Jonathan Quinchiguango:  https://github.com/orgs/AppLibresInstaReport/people/jonathanQuinchiguango.
+- Stalin Aguirre:          https://github.com/orgs/AppLibresInstaReport/people/nekopq.
+- Fernando Núñez:          https://github.com/orgs/AppLibresInstaReport/people/fercho1.
+- Ricardo Rojas:           https://github.com/orgs/AppLibresInstaReport/people/ricrojas.
+- Santiago Samaniego:      https://github.com/orgs/AppLibresInstaReport/people/Santiagobssi.
+
+
