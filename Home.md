@@ -1,4 +1,6 @@
-Bienvenidos a la wiki de InstaReport!
+
+![](https://logo-siu.c9users.io/im/log.PNG)      
+#Bienvenidos a la wiki de InstaReport!
 
 ## Objetivos
 - Desarrollar el módulo de reportes del proyecto de Cuestionario automático, haciendo uso de herramientas Open Source.
