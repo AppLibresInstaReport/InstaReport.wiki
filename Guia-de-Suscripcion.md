@@ -7,7 +7,7 @@ Recibe información sobre:
 - bugs reparados
 - noticias del proyecto
 
-Suscríbete en http://eepurl.com/bCXZtX
+Suscríbete en http://eepurl.com/bHk6gr
 
 
 
@@ -21,4 +21,4 @@ Recibe toda la información del proyecto:
 - bugs encontrados y solucionados
 - releases
 
-Suscríbete en http://eepurl.com/bCXZtX
+Suscríbete en http://eepurl.com/bHk5pH
