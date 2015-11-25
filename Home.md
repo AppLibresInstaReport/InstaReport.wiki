@@ -20,10 +20,16 @@ De llegarse a implementar la abstracción de 'curso':
 http://applibresinstareport.github.io/InstaReport/
 
 ## Nombres y Links de github de los Integrantes:
-- Jonathan Quinchiguango:  https://github.com/orgs/AppLibresInstaReport/people/jonathanQuinchiguango.
-- Stalin Aguirre:          https://github.com/orgs/AppLibresInstaReport/people/nekopq.
-- Fernando Núñez:          https://github.com/orgs/AppLibresInstaReport/people/fercho1.
-- Ricardo Rojas:           https://github.com/orgs/AppLibresInstaReport/people/ricrojas.
-- Santiago Samaniego:      https://github.com/orgs/AppLibresInstaReport/people/Santiagobssi.
+* [Aguirre Stalin]         
+* [Núñez Fernando]        
+* [Quinchiguango Jonathan]
+* [Rojas Ricardo]          
+* [Samaniego Santiago]     
+
+[Aguirre Stalin]: <https://github.com/orgs/AppLibresInstaReport/people/nekopq>
+[Núñez Fernando]: <https://github.com/orgs/AppLibresInstaReport/people/fercho1>
+[Quinchiguango Jonathan]: <https://github.com/orgs/AppLibresInstaReport/people/jonathanQuinchiguango>
+[Rojas Ricardo]: <https://github.com/orgs/AppLibresInstaReport/people/ricrojas>
+[Samaniego Santiago]: <https://github.com/orgs/AppLibresInstaReport/people/Santiagobssi>
 
 
