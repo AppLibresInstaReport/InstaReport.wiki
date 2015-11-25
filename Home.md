@@ -32,4 +32,6 @@ http://applibresinstareport.github.io/InstaReport/
 [Rojas Ricardo]: <https://github.com/orgs/AppLibresInstaReport/people/ricrojas>
 [Samaniego Santiago]: <https://github.com/orgs/AppLibresInstaReport/people/Santiagobssi>
 
+## Suscribirse al proyecto:
+Por favor, referirse a la [Guía de Suscripción](https://github.com/AppLibresInstaReport/InstaReport/wiki/Guia-de-Suscripcion)
 
