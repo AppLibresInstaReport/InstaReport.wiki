@@ -13,7 +13,7 @@ De llegarse a implementar la abstracción de 'curso':
 - Tener un listado para saber que personas pasan o reprueban el curso en base a sus calificaciones.
 
 ## Datos del Proyecto
-- Periodo activo: Octubre 2015 - Febrero 2016
+- Periodo activo: Octubre 2015 - Actualidad
 - Estado: En Desarrollo
 
 ##Sitio Web:
