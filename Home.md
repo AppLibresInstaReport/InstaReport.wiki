@@ -35,3 +35,6 @@ http://applibresinstareport.github.io/InstaReport/
 ## Suscribirse al proyecto:
 Por favor, referirse a la [Guía de Suscripción](https://github.com/AppLibresInstaReport/InstaReport/wiki/Guia-de-Suscripcion)
 
+## ¿Cómo etiquetar los issues?
+Ver la [Descripcion y uso de los labels](https://github.com/AppLibresInstaReport/InstaReport/wiki/Descripcion-de-los-labels)
+
