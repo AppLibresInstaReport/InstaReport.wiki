@@ -1,4 +1,4 @@
-# Guia para suscribirse al proyecto Open Source InstaReport
+# Guía para suscribirse al proyecto Open Source InstaReport
 
 ## Usuarios
 
