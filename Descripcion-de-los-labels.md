@@ -21,6 +21,12 @@ Para etiquetar los issues se pueden utilizar los siguientes labels:
   Antes de cerrarlo se debe referenciar al issue del cual es duplicado.
 
 ***
+- información
+  
+  issues en los que se comunique alguna información o noticia relevante para el proyecto.
+
+***
+
 
 - inválido
   
