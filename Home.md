@@ -1,5 +1,5 @@
 
-![](https://logo-siu.c9users.io/im/log.PNG)      
+![](http://i.imgur.com/0O1OJMU.png)      
 #Bienvenidos a la wiki de InstaReport!
 
 ## Objetivos
