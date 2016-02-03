@@ -23,7 +23,7 @@ Cuando hemos verificado nuestro correo, podremos ingresar a la página principal
 
 Entrando al tablero de ejemplo, vemos que tenemos listas que contienen tareas, estas tareas presentan diferentes características como etiquetas, imágenes, etc.
 
-![](http://i.imgur.com/xx4Ry3y.png)
+![](http://i.imgur.com/iOeN6Ii.png)
 
 Podemos arrastrar las tareas de una lista a otra para organizarlas de forma conveniente
 
