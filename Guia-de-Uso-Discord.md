@@ -1,4 +1,4 @@
-Discord es una aplicación de chat el cual nos permite no solo enviar y recibir texto sino tambien voz y archivos. Es de gran ayuda cuando requerimos recibir información personalmente por parte de los integrantes del proyecto.
+Discord es una aplicación de chat el cual nos permite no solo enviar y recibir texto sino tambien voz y archivos. Es de gran ayuda cuando requerimos recibir información personalmente por parte de los integrantes del proyecto. Esta aplicación es multiplataforma e incluye su versión para navegadores.
 
 Para hacer uso de la aplicación, debemos recibir un enlace el cual sirve como invitación.
 
@@ -39,4 +39,5 @@ Ahora los canales de texto, este es la barra que se usará para navegar en el se
 
 Dentro de este canal podremos enviar un mensaje y este será recibido por todos los integrantes del canal.
 
+![](http://dist.alternativeto.net/s/discord-app_154441_full.png)
 
