@@ -39,5 +39,5 @@ Por favor, referirse a la [Guía de Suscripción](https://github.com/AppLibresIn
 Ver la [Descripcion y uso de los labels](https://github.com/AppLibresInstaReport/InstaReport/wiki/Descripcion-de-los-labels)
 
 ## Sala de chat
-Tenemos una [sala de chat](https://discord.gg/0mFyzzyfb8qKLHhk) para comunicación en tiempo real sobre cualquier cuestión relacionada al proyecto.
+Tenemos una [sala de chat](https://discord.gg/0mFyzzyfb8mB9cd9) para comunicación en tiempo real sobre cualquier cuestión relacionada al proyecto.
 Para saber cómo usar el chat, dirigirse a [Guía de Uso de Discord](https://github.com/AppLibresInstaReport/InstaReport/wiki/Guia-de-Uso-Discord).
