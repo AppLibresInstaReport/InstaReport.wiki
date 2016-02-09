@@ -1,9 +1,16 @@
-Discord es una aplicación de chat el cual nos permite no solo enviar y recibir texto sino tambien voz y archivos. Es de gran ayuda cuando requerimos recibir información personalmente por parte de los integrantes del proyecto. Esta aplicación es multiplataforma e incluye su versión para navegadores.
+Discord es una aplicación de chat la cual nos permite no solo enviar y recibir texto sino tambien voz y archivos. Es de gran ayuda cuando requerimos recibir información personalmente por parte de los integrantes del proyecto. Esta aplicación es multiplataforma e incluye su versión para navegadores.
 
-Para hacer uso de la aplicación, debemos recibir un enlace el cual sirve como invitación.
+Para hacer uso de la aplicación, debemos recibir un enlace el cual sirve como invitación, el enlace para el chat del proyecto InstaReport es [este](https://discordapp.com/invite/0mFyzzyfb8mB9cd9).
 
+Cuando ingresemos por primera vez, se nos presentará la pantalla inicial de Discord en la cual debemos ingresar un nombre para poder comunicarse en el chat.
 
-A continuación se presenta información de las características básicas de Discord
+![](https://images-2.discordapp.net/.eJwVyFEOgyAMANC7cABaLcPpbQgSNNOW0Bo_lt1929_Le7urH25xm1nTBWDdNUtfvZr0VIuvIvUoqe3qs5yQzFLezsKmMIRIz5nG4UE4UYxh_FegiRBxxh8iBbj4xXKzb1zd5wsFkSLN.-is7ru4D9TOmgdWnkc2RLdtHXVs.png)
+
+Después de ingresar un nombre, se nos mostrará el canal de bienvenida con información adicional de como usar el chat.
+
+![](https://images-2.discordapp.net/.eJwVyMENwyAMAMBdGAAHbCjNNoggEjXBCDvqo-ruVe95H3PP06xmVx2yAmyHFJ6bFeWZW7WNuZ01j0Ns4Quyai77VbsKOIqYnuhdwOWBMZL_F2EKgZxPlDwuBHd_dX53O3oz3x8GhCLV.eAMpA3FduMQsQgNLshHocMuOcCE.png)
+
+A continuación se presenta información de las características básicas de Discord:
 
 Para iniciar, es una buena idea cambiar el color de fondo a oscuro para que el uso de la aplicación sea más agradable
 
