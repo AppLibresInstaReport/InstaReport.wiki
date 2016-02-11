@@ -41,3 +41,8 @@ Ver la [Descripcion y uso de los labels](https://github.com/AppLibresInstaReport
 ## Sala de chat
 Tenemos una [sala de chat](https://discord.gg/0mFyzzyfb8mB9cd9) para comunicación en tiempo real sobre cualquier cuestión relacionada al proyecto.
 Para saber cómo usar el chat, dirigirse a [Guía de Uso de Discord](https://github.com/AppLibresInstaReport/InstaReport/wiki/Guia-de-Uso-Discord).
+
+
+## Manual Uso de InstaReport
+Manual de uso se encuentra en este [Enlace](https://github.com/AppLibresInstaReport/InstaReport/blob/master/Uso%20Reportes.pdf) 
+
