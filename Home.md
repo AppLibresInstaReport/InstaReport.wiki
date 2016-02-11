@@ -14,7 +14,7 @@ De llegarse a implementar la abstracción de 'curso':
 
 ## Datos del Proyecto
 - Periodo activo: Octubre 2015 - Actualidad
-- Estado: En Desarrollo
+- Estado: Terminada
 
 ##Sitio Web:
 [InstaReportWeb]
